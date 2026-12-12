@@ -77,6 +77,7 @@ MENU_ITEMS = [
 	("SIDE-LOADED", "Loaded Fries", "Add On", "SIDES", 15, "", "ADD-CHS"),
 	("SIDE-FRYBIRD", "FryBird Fries", "Add On", "SIDES", 20, "", "ADD-CHS"),
 	("SIDE-CHEESE", "Cheese Fries", "Add On", "SIDES", 10, "", "cheese-fries-plate"),
+	("SIDE-SMASH", "Smash Fries", "Add On", "SIDES", 25, "", "ADD-CHS"),
 	("ADD-MEAL-FD", "Meal with Fries & Drink", "Add On", "ADD-ONS", 7, "Upgrade any item to a meal", "addon-meal"),
 	("ADD-BUN", "Brioche Bun", "Add On", "BURGERS", 2, "", "addon-brioche-bun"),  # grill makes it, so it shares the burger group
 	("ADD-BUN-PLAIN", "Normal Bun", "Add On", "BURGERS", 1, "", "bun-plain"),
