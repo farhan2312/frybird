@@ -271,6 +271,10 @@ def _receipt_lines(doc):
 	lines.append(_divider())
 	for item in doc.items:
 		lines.append(_columns(f"{flt(item.qty):g} x {item.item_name}", _money(item.amount)))
+		if item.get("comment"):
+			lines += [_line(text) for text in _wrap(f"    {item.comment}", indent="    ")]
+	if comments and not comments.startswith(CURBSIDE_PREFIX):
+		lines += [_line(text) for text in _wrap(f"Note: {comments}", indent="  ")]
 	lines.append(_divider())
 	if flt(doc.discount_amount):
 		lines.append(_columns("Discount", f"-{_money(doc.discount_amount)}"))
